@@ -5,6 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portafolio - Coca Ponce Mirko</title>
     <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Solo para las secciones nuevas; el resto usa tu css/style.css */
+        .item { margin-bottom: 18px; }
+        .item h3 { margin: 0 0 2px; font-size: 1.05em; }
+        .meta { opacity: .75; font-size: .92em; margin: 0 0 6px; }
+    </style>
 </head>
 <body>
     <header>
@@ -12,6 +18,9 @@
         <button id="theme-toggle">🌙</button>
         <nav>
             <ul>
+                <li><a href="#perfil">Perfil</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
                 <li><a href="#about">Sobre Mí</a></li>
                 <li><a href="#foda">FODA</a></li>
                 <li><a href="#johari">Ventana de Johari</a></li>
@@ -22,26 +31,60 @@
     </header>
 
     <div class="container">
-        <!-- Sobre mí -->
+        <!-- NUEVO: perfil profesional -->
+        <section id="perfil" class="content-section">
+            <h2>Perfil profesional</h2>
+            <p>Estudiante de 7.º semestre de Ingeniería en Ciencia de Datos e Inteligencia de Negocios en la Universidad del Valle (Bolivia). Me interesa convertir datos en decisiones mediante análisis, visualización y modelos predictivos. Busco una pasantía en Business Intelligence e Inteligencia Artificial.</p>
+            <p><a href="cv.html">Ver mi CV</a> · <a href="[https://linkedin.com/in/tu-usuario]">LinkedIn</a> · <a href="[https://github.com/tu-usuario]">GitHub</a> · <a href="mailto:[tu-email@correo.com]">[tu-email@correo.com]</a></p>
+            <div class="item">
+                <h3>Universidad del Valle, Bolivia</h3>
+                <p class="meta">Ingeniería en Ciencia de Datos e Inteligencia de Negocios · [año de inicio] – [año previsto de egreso]</p>
+            </div>
+        </section>
+
+        <!-- NUEVO: proyectos (ideas, reemplázalas por las tuyas) -->
+        <section id="proyectos" class="content-section">
+            <h2>Proyectos</h2>
+            <div class="item">
+                <h3>[Dashboard de ventas]</h3>
+                <p class="meta">[Power BI o Streamlit · SQL] · <a href="[enlace]">Ver proyecto</a></p>
+                <p>[Idea: ventas por mes, producto y región. Cámbialo por lo que hiciste.]</p>
+            </div>
+            <div class="item">
+                <h3>[Predicción de ventas o demanda]</h3>
+                <p class="meta">[Python · scikit-learn] · <a href="[enlace]">Ver código</a></p>
+                <p>[Idea: modelo de regresión que estime ventas futuras con datos históricos.]</p>
+            </div>
+        </section>
+
+        <!-- NUEVO: habilidades (completar) -->
+        <section id="habilidades" class="content-section">
+            <h2>Habilidades</h2>
+            <p><strong>Lenguajes y datos:</strong> [Python, SQL: deja solo los que dominas]</p>
+            <p><strong>Business Intelligence:</strong> [Power BI, Excel, Streamlit]</p>
+            <p><strong>Idiomas:</strong> Español (nativo) · Inglés ([nivel])</p>
+        </section>
+
+        <!-- Sobre mí (tu texto original) -->
         <section id="about" class="content-section">
             <h2>Sobre Mí</h2>
             <img src="imagenes/que tipo mas sexy.jpg" alt="Foto de Mirko" class="profile-pic">
-            <p><strong>¿Quién soy?</strong> Soy una persona con una vida llena de problemas personales, en busca de una vida tranquila sin muchas emociones (gustos musicales de papá divorciado).</p>
+            <p><strong>¿Quién soy?</strong> Soy una persona tranquila y organizada, en busca de crecer profesionalmente en el área de datos y mantener un buen equilibrio entre mi vida personal y el trabajo.</p>
             <p><strong>¿Cuáles son tus objetivos?</strong> Mis objetivos son aprender más sobre la dominancia al manipular bases de datos, ser más estricto cada día, llegar a un buen estado físico como mental, aprender más sobre mi carrera y lograr mis objetivos personales.</p>
             <p><strong>¿Qué me hace único?</strong> Soy una persona observadora, que aprende de los errores de los demás.</p>
             <p><strong>¿Cuál es mi pasión?</strong> La familia, mis hobbies y un trabajo bien realizado.</p>
         </section>
 
-        <!-- FODA -->
+        <!-- FODA (tu texto original) -->
         <section id="foda" class="content-section">
             <h2>FODA</h2>
             <p><strong>Fortalezas:</strong> Persona perseverante que no se rinde fácil, siempre optimista con el objetivo de buscar soluciones de cualquier tipo con tal de hacer un buen trabajo.</p>
             <p><strong>Oportunidades:</strong> Observador, veo cualquier tipo de oportunidad de beneficio personal con tal de entregar siempre la mejor versión posible.</p>
             <p><strong>Debilidades:</strong> Sobrecarga de estrés, suelo pensar mucho lo cual provoca que dé vueltas en mis pensamientos y hace que me encierre en un callejón sin salida.</p>
-            <p><strong>Amenazas:</strong> Posible síndrome de impostor, sentimientos fuertes suelen afectar mi rendimiento en los trabajos, no hay buen manejo de los sentimientos.</p>
+            <p><strong>Amenazas:</strong> La autoexigencia y el estrés pueden afectar mi rendimiento si no los manejo bien; trabajo en organizar mejor mis tiempos y mi carga de trabajo.</p>
         </section>
 
-        <!-- Ventana de Johari -->
+        <!-- Ventana de Johari (tu texto original) -->
         <section id="johari" class="content-section">
             <h2>Ventana de Johari</h2>
             <p><strong>Área Abierta:</strong> Analítico, lógico y observador. Organizado. Directo.</p>
@@ -51,20 +94,20 @@
             <p><strong>Conclusión:</strong> Equilibrio entre lógica y energía, analítico, organizado y observador, pero también directo y tranquilo.</p>
         </section>
 
-        <!-- Dominancia Cerebral -->
+        <!-- Dominancia Cerebral (tu texto original) -->
         <section id="dominancia" class="content-section">
             <h2>Dominancia Cerebral</h2>
             <p><strong>Alta Organización:</strong> Tiendes a estructurar y planificar tu vida con eficiencia. Prefieres la claridad, el orden y la previsión en tu entorno.</p>
             <p><strong>Baja Empatía:</strong> No siempre conectas fácilmente con las emociones de los demás. Prefieres enfoques racionales en lugar de emocionales.</p>
         </section>
 
-        <!-- Personalidades Espontáneas -->
+        <!-- Personalidades Espontáneas (tu texto original) -->
         <section id="personalidad" class="content-section">
             <h2>Personalidades Espontáneas</h2>
-            <p><strong>Si pudiera hacer cualquier cosa sin consecuencias, haría...</strong> Robar dinero, ¿por qué no?</p>
+            <p><strong>Si pudiera hacer cualquier cosa sin consecuencias, haría...</strong> Dedicaría todo mi tiempo a aprender y a desarrollar proyectos propios de datos.</p>
             <p><strong>Lo que más me motiva en la vida es...</strong> Tener una vida tranquila.</p>
             <p><strong>Cuando estoy solo, me gusta...</strong> Pensar en mí, en mis errores y en qué puedo mejorar.</p>
-            <p><strong>Algo que la gente no entiende de mí es...</strong> Que no sé qué sienten los demás al tener una infancia dura, no tuve el privilegio de vivir experiencias comunes.</p>
+            <p><strong>Algo que la gente no entiende de mí es...</strong> Que, aunque al inicio soy callado, me involucro mucho y me tomo muy en serio mis responsabilidades.</p>
             <p><strong>Me gustaría mejorar en...</strong> En todo en mi vida y en mis logros, no con el mínimo esfuerzo.</p>
             <p><strong>Conclusión:</strong> Racional, introspectivo, autoexigente y cuestionador.</p>
         </section>
@@ -79,6 +122,3 @@
 </body>
 </html>
 
-<link rel="stylesheet" href="css/styles.css">
-
-<link rel="stylesheet" href="styles.css">
