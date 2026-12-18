@@ -1,138 +1,139 @@
-/* Estilos generales */
+/* Portafolio - Mirko Coca Ponce
+   Estilo minimalista y profesional, con modo claro y oscuro. */
+
+:root {
+    --bg: #f6f7f9;
+    --surface: #ffffff;
+    --ink: #1c2330;
+    --muted: #5b6575;
+    --line: #e1e5ea;
+    --accent: #1f5f8b;
+}
+
+body.dark-mode {
+    --bg: #12161d;
+    --surface: #181e27;
+    --ink: #e6e9ee;
+    --muted: #9aa4b2;
+    --line: #28303c;
+    --accent: #6db3e0;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+
 body {
-    font-family: Arial, sans-serif;
     margin: 0;
-    padding: 0;
-    background-color: #f4f4f4;
-    color: #333;
-    transition: background 0.3s, color 0.3s;
+    background: var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+    transition: background .25s, color .25s;
 }
 
-.dark-mode {
-    background-color: #222;
-    color: #ddd;
-}
-
-.container {
-    width: 80%;
-    margin: auto;
-    padding: 20px;
-}
-
-h2 {
-    border-bottom: 2px solid #444;
-    padding-bottom: 5px;
-}
+a { color: var(--accent); text-underline-offset: 3px; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
 
 /* Header */
 header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
     display: flex;
-    justify-content: space-between;
+    flex-wrap: wrap;
     align-items: center;
-    padding: 20px;
-    background: #0073e6;
-    color: white;
+    gap: 8px 24px;
+    padding: 14px 32px;
+    background: var(--surface);
+    border-bottom: 1px solid var(--line);
 }
 
 header h1 {
+    order: 1;
     margin: 0;
+    font: 700 1.3rem/1.2 Georgia, "Times New Roman", serif;
+    letter-spacing: -0.01em;
 }
 
-nav ul {
-    list-style: none;
-    display: flex;
-    padding: 0;
-}
-
-nav ul li {
-    margin: 0 15px;
-}
-
-nav ul li a {
+nav { order: 2; margin-left: auto; }
+nav ul { display: flex; flex-wrap: wrap; gap: 4px 20px; list-style: none; margin: 0; padding: 0; }
+nav a {
+    color: var(--muted);
     text-decoration: none;
-    color: white;
-    font-weight: bold;
+    font-size: .92rem;
+    padding: 4px 0;
+    border-bottom: 2px solid transparent;
+    transition: color .2s, border-color .2s;
 }
+nav a:hover { color: var(--ink); border-bottom-color: var(--accent); }
 
 #theme-toggle {
-    background: none;
-    border: none;
-    font-size: 20px;
+    order: 3;
+    width: 36px;
+    height: 36px;
+    display: grid;
+    place-items: center;
+    font-size: 1rem;
     cursor: pointer;
-    color: white;
+    background: transparent;
+    border: 1px solid var(--line);
+    border-radius: 50%;
+    color: var(--ink);
+    transition: background .2s;
+}
+#theme-toggle:hover { background: var(--bg); }
+
+/* Contenido */
+.container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 24px 24px 80px;
 }
 
-/* Secciones */
 .content-section {
-    background: white;
-    padding: 20px;
-    margin: 20px 0;
-    border-radius: 8px;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 36px 0;
+    border-bottom: 1px solid var(--line);
+}
+.content-section:last-child { border-bottom: 0; }
+.content-section::after { content: ""; display: block; clear: both; }
+
+h2 {
+    margin: 0 0 16px;
+    font: 700 1.5rem/1.25 Georgia, "Times New Roman", serif;
+    letter-spacing: -0.01em;
 }
 
-.dark-mode .content-section {
-    background: #333;
-    box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
-}
+p { margin: 0 0 12px; max-width: 68ch; }
+strong { font-weight: 600; }
 
-/* Imagen de perfil */
+/* Entradas de educación y proyectos */
+.item { margin-bottom: 20px; }
+.item h3 { margin: 0 0 2px; font-size: 1.05rem; }
+.meta { margin: 0 0 6px; color: var(--muted); font-size: .92rem; }
+
+/* Foto de perfil */
 .profile-pic {
-    width: 150px;
-    height: 150px;
+    float: right;
+    width: 140px;
+    height: 140px;
+    margin: 0 0 12px 24px;
     border-radius: 50%;
     object-fit: cover;
-    display: block;
-    margin: 10px auto;
+    border: 3px solid var(--surface);
+    box-shadow: 0 0 0 1px var(--line);
 }
 
-/* Estilos específicos */
-.foda-container, .johari-container, .cerebral-container, .spontaneous-container {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
+/* Móvil */
+@media (max-width: 640px) {
+    header { padding: 12px 16px; }
+    header h1 { flex: 1; font-size: 1.15rem; }
+    nav { order: 4; width: 100%; margin-left: 0; overflow-x: auto; }
+    nav ul { flex-wrap: nowrap; gap: 18px; padding-bottom: 4px; }
+    nav a { white-space: nowrap; }
+    .container { padding: 8px 18px 60px; }
+    .profile-pic { float: none; display: block; margin: 0 auto 18px; }
 }
 
-.foda-container div, .johari-container div, .cerebral-container div, .spontaneous-container div {
-    background: #e0e0e0;
-    padding: 15px;
-    border-radius: 5px;
-}
-
-.dark-mode .foda-container div,
-.dark-mode .johari-container div,
-.dark-mode .cerebral-container div,
-.dark-mode .spontaneous-container div {
-    background: #555;
-}
-
-/* Galería de imágenes */
-.gallery {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-    gap: 10px;
-}
-
-.gallery img {
-    width: 100%;
-    border-radius: 5px;
-}
-
-/* Formulario de contacto */
-form {
-    display: flex;
-    flex-direction: column;
-}
-
-form input, form textarea, form button {
-    margin: 10px 0;
-    padding: 10px;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-}
-
-.dark-mode form input, .dark-mode form textarea, .dark-mode form button {
-    background: #444;
-    color: white;
-    border: 1px solid #777;
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { transition: none !important; }
 }
